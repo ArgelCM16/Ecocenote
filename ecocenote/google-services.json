@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "160574715756",
+    "project_id": "ecocenote-bb6b4",
+    "storage_bucket": "ecocenote-bb6b4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:160574715756:android:aece1cca3eb29ae2932549",
+        "android_client_info": {
+          "package_name": "com.example.ecocenote"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2Sccc-baCVBRMbYOH2RldgoChVJ99jkc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
